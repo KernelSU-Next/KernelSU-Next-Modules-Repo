@@ -183,5 +183,12 @@
     "author": "ViRb3",
     "repoUrl": "https://github.com/ViRb3/magisk-frida",
     "license": "Unknown"
+  },
+  {
+    "name": "Escareal WeChat",
+    "description": "Open-source WeChat enhancement module with Apple iOS 26 Liquid Glass native UI, multi-user/clone independent management, WebUI target control, and unified Zygisk Root module support.",
+    "author": "Escareal",
+    "repoUrl": "https://github.com/Escareal/Escareal-WeChat",
+    "license": "GPL-3.0"
   }
 ]
