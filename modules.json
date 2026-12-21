@@ -183,5 +183,12 @@
     "author": "ViRb3",
     "repoUrl": "https://github.com/ViRb3/magisk-frida",
     "license": "Unknown"
+  },
+  {
+    "name": "ADB 智能控制",
+    "description": "Automatically enables USB debugging when a cable is connected and disables it when unplugged; includes foreground-app guard, boot kernel-module unloading, and a themed WebUI with liquid glass, wallpaper and navigation gestures.",
+    "author": "zllsyyds",
+    "repoUrl": "https://github.com/zllsyyds/ksu-adb-control",
+    "license": "MIT"
   }
 ]
