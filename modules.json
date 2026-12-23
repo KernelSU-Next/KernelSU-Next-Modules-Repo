@@ -185,10 +185,32 @@
     "license": "Unknown"
   },
   {
-    "name": "SusDock",
-    "description": "A SuSFS Manager for LKM Setups",
-    "author": "Nix24",
-    "repoUrl": "https://github.com/Nixie24/susdock",
-    "license": "GPL-2.0-only"
+    "name": "Specter",
+    "description": "Unified Play Integrity and root hiding stack for Android",
+    "author": "dpejoh",
+    "repoUrl": "https://github.com/dpejoh/specter",
+    "license": "GPL-3.0"
+  },
+  {
+    "name": "Universal GMS Doze",
+    "description": "Patches Google Play services and certain processes/services to be able to use battery optimization",
+    "author": "gloeyisk",
+    "repoUrl": "https://github.com/gloeyisk/universal-gms-doze",
+    "license": "GPL-2.0"
+  },
+  {
+    "name": "ClearBox",
+    "description": "A Magisk module dedicated to automatic cleaning and optimization of Android",
+    "author": "FlyCome",
+    "repoUrl": "https://github.com/FLYCOM-E/ClearBox",
+    "license": "GPL-3.0"
+  },
+  {
+    "name": "ClearBox",
+    "description": "A Magisk module dedicated to automatic cleaning and optimization of Android",
+    "author": "FlyCome",
+    "repoUrl": "https://github.com/FLYCOM-E/ClearBox",
+    "license": "GPL-3.0"
   }
 ]
+
