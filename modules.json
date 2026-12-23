@@ -211,6 +211,14 @@
     "author": "Nix24",
     "repoUrl": "https://github.com/Nixie24/susdock",
     "license": "GPL-2.0-only"
-  }
+  },
+  {
+    "name": "Sortify",
+    "description": "Automatically organizes Android downloads with preview, custom rules, duplicate detection, and Undo.",
+    "author": "xCaptaiN09",
+    "repoUrl": "https://github.com/xCaptaiN09/Sortify",
+    "license": "MIT",
+    "bannerUrl": "https://raw.githubusercontent.com/xCaptaiN09/Sortify/main/banner.png"
+   }
 ]
 
