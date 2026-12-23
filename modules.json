@@ -57,7 +57,6 @@
     "author": "sidex15",
     "repoUrl": "https://github.com/sidex15/deviceidchanger",
     "license": "AGPL-3.0"
-
   },
   {
     "name": "SUSFS-FOR-KERNELSU",
@@ -247,6 +246,13 @@
     "author": "reaindy, yuppiesnotzhuhao",
     "repoUrl": "https://github.com/yuppiesnotzhuhao/play_keep",
     "license": "GPL-3.0"
+  },
+  {
+    "name": "Skyward Recovery 助手",
+    "description": "WebUI helper for Skyward Recovery (KernelSU/SukiSU/APatch/Magisk). WARNING: Flashes vendor_boot/recovery partitions; verify device compatibility & backup before use.",
+    "author": "Skyward (fenta4333)",
+    "repoUrl": "https://github.com/fenta4333/skyward_helper",
+    "license": "AGPL-3.0"
   }
 ]
 
