@@ -227,6 +227,13 @@
     "repoUrl": "https://github.com/LuigiColantuono/Power11",
     "license": "MIT",
     "bannerUrl": "https://raw.githubusercontent.com/LuigiColantuono/Power11/main/module/banner.png"
+  },
+  {
+    "name": "RKP Manufacturer Auto-Match",
+    "description": "Auto-detect RKP keybox map[3] manufacturer and match props at boot with Zygisk per-app restore",
+    "author": "Najip",
+    "repoUrl": "https://github.com/Najip/RKP-Mfr-Auto-Match",
+    "license": "GPL-3.0"
   }
 ]
 
