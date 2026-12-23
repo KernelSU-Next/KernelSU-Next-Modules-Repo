@@ -197,6 +197,13 @@
     "author": "gloeyisk",
     "repoUrl": "https://github.com/gloeyisk/universal-gms-doze",
     "license": "GPL-2.0"
+  },
+  {
+    "name": "ClearBox",
+    "description": "A Magisk module dedicated to automatic cleaning and optimization of Android",
+    "author": "FlyCome",
+    "repoUrl": "https://github.com/FLYCOM-E/ClearBox",
+    "license": "GPL-3.0"
   }
 ]
 
