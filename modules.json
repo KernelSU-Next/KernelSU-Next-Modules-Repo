@@ -219,6 +219,14 @@
     "repoUrl": "https://github.com/xCaptaiN09/Sortify",
     "license": "MIT",
     "bannerUrl": "https://raw.githubusercontent.com/xCaptaiN09/Sortify/main/banner.png"
-   }
+  },
+  {
+    "name": "Power11",
+    "description": "Bring back the old gem from Android 11. The classic AOSP power menu on HyperOS",
+    "author": "Luigi Colantuono",
+    "repoUrl": "https://github.com/LuigiColantuono/Power11",
+    "license": "MIT",
+    "bannerUrl": "https://raw.githubusercontent.com/LuigiColantuono/Power11/main/module/banner.png"
+  }
 ]
 
