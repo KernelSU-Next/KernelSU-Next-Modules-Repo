@@ -38,11 +38,11 @@
   },
   {
     "name": "✨ COPG Spoof ✨",
-    "description": "Ultimate Device Spoofer for Android Games/Apps + CPU Spoofer",
+    "description": "Advanced per-app device, CPU and GPU spoofer for games and apps: device profiles, per-app CPU models, prop and Android ID spoofing, all from an on-device WebUI.",
     "author": "Alireza Parsi",
     "repoUrl": "https://github.com/AlirezaParsi/COPG",
     "license": "Apache-2.0",
-    "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/COPG/JSON/banner.png"
+    "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/COPG/JSON/module/banner.png"
   },
   {
     "name": "Play Integrity Fix [INJECT]",
@@ -254,6 +254,14 @@
     "author": "Skyward (fenta4333)",
     "repoUrl": "https://github.com/fenta4333/skyward_helper",
     "license": "AGPL-3.0"
+  },
+  {
+    "name": "NextBoard",
+    "description": "More keyboard for your Gboard: an endless clipboard for texts and pictures, PC keys, 58 text fonts, every symbol, your own keyboard font and emoji, and a scanner for QR codes, barcodes and text on your screen.",
+    "author": "Alireza Parsi",
+    "repoUrl": "https://github.com/AlirezaParsi/NextBoard",
+    "license": "Apache-2.0",
+    "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/art/banner.png"
   }
 ]
 
