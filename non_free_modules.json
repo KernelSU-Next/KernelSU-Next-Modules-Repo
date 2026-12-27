@@ -12,5 +12,13 @@
     "name": "Tricky Store",
     "repoUrl": "https://github.com/5ec1cff/TrickyStore",
     "description": "A trick of keystore"
+  },
+  {
+    "author": "Alireza Parsi",
+    "license": "Closed-Source",
+    "name": "Ferret",
+    "repoUrl": "https://github.com/AlirezaParsi/ferret-releases",
+    "description": "Change the numbers in your games, add features to your apps. Memory scanner and code injection for Android, a Zygisk module.",
+    "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/ferret-releases/main/art/banner.png"
   }
 ]
