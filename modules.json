@@ -262,6 +262,13 @@
     "repoUrl": "https://github.com/AlirezaParsi/NextBoard",
     "license": "Apache-2.0",
     "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/art/banner.png"
+  },
+  {
+    "name": "IHateAds",
+    "description": "System-wide ad blocker in Rust: DNS and HTTPS filtering, per-app firewall and hotspot blocking, with a WebUI. No VPN slot used.",
+    "author": "Ash",
+    "repoUrl": "https://github.com/ash-iir/ihateads",
+    "license": "MIT",
+    "bannerUrl": "https://raw.githubusercontent.com/ash-iir/ihateads/main/module/banner.gif"
   }
 ]
-
