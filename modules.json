@@ -163,6 +163,13 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "TeeKa",
+    "description": "Keystore engine for the apps you pick, with a built-in WebUI",
+    "author": "Najip",
+    "repoUrl": "https://github.com/Najip/TeeKa",
+    "license": "Custom"
+  },
+  {
     "name": "HMA-OSS",
     "description": "A Zygisk backend for HMA-OSS",
     "author": "frknkrc44",
