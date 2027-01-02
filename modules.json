@@ -81,6 +81,13 @@
     "license": "AGPL-3.0"
   },
   {
+    "name": "Akar Zygisk",
+    "description": "Standalone Zygisk with a WebUI that tells you whether it is working and, if not, why",
+    "author": "Najip",
+    "repoUrl": "https://github.com/Najip/AkarZygisk",
+    "license": "GPL-3.0"
+  },
+  {
     "name": "Yuri Keybox Manager",
     "description": "A systemless module to get strong integrity so easily",
     "author": "Yuri, Tam and Yurikey Developers",
