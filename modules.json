@@ -262,6 +262,13 @@
     "repoUrl": "https://github.com/AlirezaParsi/NextBoard",
     "license": "Apache-2.0",
     "bannerUrl": "https://raw.githubusercontent.com/AlirezaParsi/NextBoard/main/art/banner.png"
+  },
+  {
+    "name": "Akar A11y",
+    "description": "Keeps the accessibility services you choose switched on when HyperOS turns them off",
+    "author": "Najip",
+    "repoUrl": "https://github.com/Najip/AkarA11y",
+    "license": "GPL-3.0"
   }
 ]
 
